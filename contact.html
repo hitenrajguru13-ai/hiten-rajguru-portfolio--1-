@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Hiten Rajguru</title>
+    <meta name="description" content="Get in touch with Hiten Rajguru for UI/UX, visual design, front-end, and creative-media roles, internships, and freelance work." />
+    <meta name="author" content="Hiten Rajguru" />
+    <meta name="theme-color" content="#0b0e0f" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Contact | Hiten Rajguru" />
+    <meta property="og:description" content="Open to roles, internships, and freelance work in design and creative front-end." />
+    <meta property="og:image" content="assets/img/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/img/favicon-512.png" />
+    <link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="page-contact">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Guide welcome shutter (rolled up by the stickman via JS) -->
+    <div class="guide-shutter" data-shutter aria-hidden="true">
+      <div class="shutter-slats"></div>
+      <div class="shutter-badge"><img src="assets/img/favicon-512.png" alt="" width="64" height="64" /><span>CONTACT</span></div>
+    </div>
+    <div class="cursor-glow" data-cursor aria-hidden="true"></div>
+    <div class="site-grain" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"><span data-progress></span></div>
+
+    <header class="site-header" data-header>
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Hiten Rajguru — home">
+          <img class="brand-mark" src="assets/img/favicon-512.png" alt="" width="512" height="512" />
+          <span class="brand-name">Hiten Rajguru</span>
+        </a>
+        <nav class="site-nav" data-nav aria-label="Primary">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="projects.html" class="nav-link">Projects</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link" aria-current="page">Contact</a>
+          <a href="assets/docs/Hiten_Rajguru_Resume.pdf" class="nav-resume" download>Resume <i class="bi bi-download" aria-hidden="true"></i></a>
+        </nav>
+        <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="page-hero-inner reveal">
+          <p class="eyebrow"><span class="eyebrow-index">01</span> Contact</p>
+          <h1 class="page-title">Let's create something meaningful.</h1>
+          <p class="page-sub">Open to UI/UX, visual design, front-end, and creative-media roles, internships, and freelance work.</p>
+        </div>
+      </section>
+
+      <section class="section contact">
+        <div class="contact-inner">
+          <div class="contact-copy reveal">
+            <h2 class="contact-heading">Say hello.</h2>
+            <p class="contact-text">Have a role, a project, or an idea in mind? Send a note and I'll get back to you. The quickest way to reach me is email.</p>
+
+            <div class="contact-direct">
+              <a class="contact-email" href="mailto:hitenrajguru06@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i><span>hitenrajguru06@gmail.com</span></a>
+              <button class="copy-email" type="button" data-copy-email="hitenrajguru06@gmail.com" aria-label="Copy email address"><i class="bi bi-clipboard" aria-hidden="true"></i><span data-copy-label>Copy</span></button>
+            </div>
+
+            <p class="socials-label">Find me online</p>
+            <div class="socials">
+              <a class="social" href="https://github.com/hitenrajguru13-ai" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i><span>GitHub</span></a>
+              <a class="social" href="https://www.instagram.com/hitenrajguru/" target="_blank" rel="noopener noreferrer" data-instagram><i class="bi bi-instagram" aria-hidden="true"></i><span>Instagram</span></a>
+              <a class="social" href="https://www.youtube.com/@hitenRajguru" target="_blank" rel="noopener noreferrer"><i class="bi bi-youtube" aria-hidden="true"></i><span>YouTube</span></a>
+              <a class="social" href="mailto:hitenrajguru06@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i><span>Email</span></a>
+            </div>
+
+            <div class="contact-meta"><span><i class="bi bi-geo-alt" aria-hidden="true"></i> Based in Canada</span></div>
+          </div>
+
+          <form class="contact-form reveal" data-contact-form novalidate>
+            <div class="field"><label for="cf-name">Name</label><input id="cf-name" type="text" name="name" autocomplete="name" placeholder="Your name" required /></div>
+            <div class="field"><label for="cf-email">Email</label><input id="cf-email" type="email" name="email" autocomplete="email" placeholder="you@email.com" required /></div>
+            <div class="field"><label for="cf-project">Project type</label>
+              <select id="cf-project" name="project">
+                <option>UI/UX Design</option><option>Front-End Development</option><option>Branding &amp; Graphic Design</option><option>Motion / Video</option><option>Internship</option><option>Other</option>
+              </select>
+            </div>
+            <div class="field"><label for="cf-message">Message</label><textarea id="cf-message" name="message" rows="5" placeholder="Tell me a little about what you have in mind." required></textarea></div>
+            <button class="btn btn-primary" type="submit" data-magnetic><span>Open email draft</span><i class="bi bi-send" aria-hidden="true"></i></button>
+            <p class="form-note" data-form-note role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/img/favicon-512.png" alt="" width="512" height="512" />
+          <div><p class="footer-name">Hiten Rajguru</p><p class="footer-role">UI/UX Designer &amp; Creative Front-End Developer</p></div>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+        </nav>
+        <div class="footer-social">
+          <a href="https://github.com/hitenrajguru13-ai" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+          <a href="https://www.instagram.com/hitenrajguru/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" data-instagram><i class="bi bi-instagram" aria-hidden="true"></i></a>
+          <a href="https://www.youtube.com/@hitenRajguru" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+          <a href="mailto:hitenrajguru06@gmail.com" aria-label="Email"><i class="bi bi-envelope" aria-hidden="true"></i></a>
+        </div>
+        <p class="footer-legal">&copy; <span data-year></span> Hiten Rajguru · Designed &amp; built by Hiten Rajguru.</p>
+      </div>
+    </footer>
+
+    <div class="stickman-stage" data-stickman aria-hidden="true"></div>
+    <script src="script.js"></script>
+  </body>
+</html>

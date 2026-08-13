@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Hiten Rajguru</title>
+    <meta name="description" content="About Hiten Rajguru — a Canada-based UI/UX designer and creative front-end developer. Skills, tools, education, and experience." />
+    <meta name="author" content="Hiten Rajguru" />
+    <meta name="theme-color" content="#0b0e0f" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="About | Hiten Rajguru" />
+    <meta property="og:description" content="UI/UX designer and creative front-end developer — skills, tools, education, and experience." />
+    <meta property="og:image" content="assets/img/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/img/favicon-512.png" />
+    <link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="page-about">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Guide welcome shutter (rolled up by the stickman via JS) -->
+    <div class="guide-shutter" data-shutter aria-hidden="true">
+      <div class="shutter-slats"></div>
+      <div class="shutter-badge"><img src="assets/img/favicon-512.png" alt="" width="64" height="64" /><span>ABOUT</span></div>
+    </div>
+    <div class="cursor-glow" data-cursor aria-hidden="true"></div>
+    <div class="site-grain" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"><span data-progress></span></div>
+
+    <header class="site-header" data-header>
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Hiten Rajguru — home">
+          <img class="brand-mark" src="assets/img/favicon-512.png" alt="" width="512" height="512" />
+          <span class="brand-name">Hiten Rajguru</span>
+        </a>
+        <nav class="site-nav" data-nav aria-label="Primary">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="projects.html" class="nav-link">Projects</a>
+          <a href="about.html" class="nav-link" aria-current="page">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+          <a href="assets/docs/Hiten_Rajguru_Resume.pdf" class="nav-resume" download>Resume <i class="bi bi-download" aria-hidden="true"></i></a>
+        </nav>
+        <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="page-hero-inner reveal">
+          <p class="eyebrow"><span class="eyebrow-index">01</span> About</p>
+          <h1 class="page-title">Design, motion, and code — under one roof.</h1>
+          <p class="page-sub">A multidisciplinary designer and developer who cares about the whole arc of a project.</p>
+        </div>
+      </section>
+
+      <!-- ABOUT + PORTRAIT -->
+      <section class="section about">
+        <div class="about-split">
+          <div class="about-portrait reveal">
+            <img src="assets/img/hiten-profile.jpg" alt="Portrait of Hiten Rajguru at the Columbia Icefield, Canada" width="1000" height="1000" />
+            <span class="portrait-badge"><i class="bi bi-geo-alt" aria-hidden="true"></i> Canada</span>
+          </div>
+          <div class="about-body reveal">
+            <p class="about-lead">I'm Hiten Rajguru, a multidisciplinary UI/UX designer and creative front-end developer based in Canada. I combine user-centered design, visual storytelling, motion, and code to build digital experiences that are clear, engaging, and memorable.</p>
+            <p>I'm studying Interactive Media Design at Seneca Polytechnic, and my work moves comfortably across UI/UX, web development, branding, motion design, video editing, and 3D experimentation. I like the whole arc of a project — from research and wireframes to the last hover state — and I care about the small details that make an interface feel effortless.</p>
+            <ul class="about-tags" aria-label="What I work across">
+              <li>UI/UX Design</li><li>Front-End Development</li><li>Branding</li>
+              <li>Motion Design</li><li>Video Editing</li><li>3D Experimentation</li>
+            </ul>
+            <div class="about-actions">
+              <a class="btn btn-primary btn-sm" data-magnetic href="projects.html"><span>See my work</span><i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+              <a class="btn btn-outline btn-sm" data-magnetic href="assets/docs/Hiten_Rajguru_Resume.pdf" download><span>Download resume</span><i class="bi bi-download" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section skills" id="skills">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-index">02</span> Skills &amp; tools</p>
+          <h2 class="section-title">What I work with.</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-col reveal">
+            <h3 class="skill-cat"><i class="bi bi-bezier2" aria-hidden="true"></i> Design &amp; UX</h3>
+            <ul class="skill-list"><li>Figma</li><li>Wireframing</li><li>Prototyping</li><li>User Research</li><li>User Flows</li><li>Visual Hierarchy</li><li>Responsive UI Design</li></ul>
+          </div>
+          <div class="skill-col reveal">
+            <h3 class="skill-cat"><i class="bi bi-code-slash" aria-hidden="true"></i> Development</h3>
+            <ul class="skill-list"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git &amp; GitHub</li><li>Swift</li><li>SwiftUI</li><li>MySQL</li><li>PostgreSQL</li></ul>
+          </div>
+          <div class="skill-col reveal">
+            <h3 class="skill-cat"><i class="bi bi-stars" aria-hidden="true"></i> Creative Media</h3>
+            <ul class="skill-list"><li>Adobe Photoshop</li><li>Adobe Illustrator</li><li>Adobe Premiere Pro</li><li>Adobe After Effects</li><li>Blender</li></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION & EXPERIENCE -->
+      <section class="section timeline-section" id="journey">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-index">03</span> Education &amp; experience</p>
+          <h2 class="section-title">The path so far.</h2>
+        </div>
+        <div class="timeline-grid">
+          <div class="timeline reveal" aria-label="Education">
+            <h3 class="timeline-heading">Education</h3>
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <span class="timeline-date">May 2024 — Sep 2026</span>
+                <h4>Interactive Media Design</h4>
+                <p class="timeline-org">Seneca Polytechnic · Ontario, Canada</p>
+                <p>Design-focused program spanning UI/UX, front-end development, motion, and creative media.</p>
+              </li>
+              <li class="timeline-item">
+                <span class="timeline-date">Jul 2018 — Jul 2021</span>
+                <h4>Diploma in Computer Engineering</h4>
+                <p class="timeline-org">Parul Polytechnic Institute · Vadodara, India</p>
+                <p>Foundations in computing, programming, and engineering fundamentals.</p>
+              </li>
+            </ol>
+          </div>
+          <div class="timeline reveal" aria-label="Experience">
+            <h3 class="timeline-heading">Experience</h3>
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <span class="timeline-date">Dec 2023 — Mar 2024</span>
+                <h4>Frontend Developer Intern</h4>
+                <p class="timeline-org">Techomax Solutions · Bharuch, India</p>
+                <ul class="timeline-points">
+                  <li>Built responsive web pages with cross-browser and mobile compatibility.</li>
+                  <li>Improved user experience with interactive UI components and performance tuning.</li>
+                  <li>Collaborated with the team to strengthen front-end functionality and design consistency.</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- RESUME CTA -->
+      <section class="section resume-cta" id="resume">
+        <div class="resume-band reveal">
+          <div class="resume-copy">
+            <p class="eyebrow"><span class="eyebrow-index">04</span> Resume</p>
+            <h2 class="section-title">Want the one-page version?</h2>
+            <p class="section-sub">My resume covers education, experience, skills, and projects in a single PDF.</p>
+          </div>
+          <div class="resume-actions">
+            <a class="btn btn-primary" data-magnetic href="assets/docs/Hiten_Rajguru_Resume.pdf" download><span>Download resume</span><i class="bi bi-download" aria-hidden="true"></i></a>
+            <a class="btn btn-ghost" data-magnetic href="assets/docs/Hiten_Rajguru_Resume.pdf" target="_blank" rel="noopener noreferrer"><span>Open in browser</span><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/img/favicon-512.png" alt="" width="512" height="512" />
+          <div><p class="footer-name">Hiten Rajguru</p><p class="footer-role">UI/UX Designer &amp; Creative Front-End Developer</p></div>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+        </nav>
+        <div class="footer-social">
+          <a href="https://github.com/hitenrajguru13-ai" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+          <a href="https://www.instagram.com/hitenrajguru/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" data-instagram><i class="bi bi-instagram" aria-hidden="true"></i></a>
+          <a href="https://www.youtube.com/@hitenRajguru" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+          <a href="mailto:hitenrajguru06@gmail.com" aria-label="Email"><i class="bi bi-envelope" aria-hidden="true"></i></a>
+        </div>
+        <p class="footer-legal">&copy; <span data-year></span> Hiten Rajguru · Designed &amp; built by Hiten Rajguru.</p>
+      </div>
+    </footer>
+
+    <div class="stickman-stage" data-stickman aria-hidden="true"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
