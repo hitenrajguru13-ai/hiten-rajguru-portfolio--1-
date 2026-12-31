@@ -1,0 +1,51 @@
+/* HostelHub detail page only. The shared portfolio design is unchanged. */
+.hostelhub-detail {
+  width: min(100% - 2 * var(--gutter), var(--maxw));
+  margin-inline: auto;
+  padding-block: clamp(7rem, 12vw, 10rem) clamp(3rem, 8vw, 7rem);
+}
+.hh-intro .eyebrow { margin-top: 2rem; }
+.hh-back { color: var(--accent); display: block; width: max-content; font-family: var(--mono); font-size: .87rem; }
+.hh-intro h1 { font-size: clamp(3.5rem, 8.4vw, 7rem); margin-block: .6rem; }
+.hh-tagline { color: #e7b86b; font: 600 clamp(1.4rem, 2.8vw, 2.4rem)/1.2 var(--display); }
+.hh-lead { max-width: 65ch; color: var(--soft); margin-block: 1.5rem; }
+.hh-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.1rem 2rem;
+  padding: 1.5rem 0;
+  margin-block: 2rem;
+  border-block: 1px solid var(--line);
+}
+.hh-facts dt { font-family: var(--mono); font-size: .75rem; color: var(--accent); text-transform: uppercase; letter-spacing: .07em; }
+.hh-facts dd { color: var(--soft); font-size: .95rem; }
+.hh-cover { margin-top: 2rem; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--radius-lg); }
+.hh-notice, .hh-next {
+  background: var(--ink-2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: clamp(1.2rem, 4vw, 2.25rem);
+  margin-block: 2.5rem;
+}
+.hh-notice { border-left: 3px solid #e7b86b; }
+.hh-notice h2, .hh-next h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); }
+.hh-notice p, .hh-next p { color: var(--soft); margin-block: .7rem; max-width: 80ch; }
+.hh-walkthrough { margin-block: clamp(3rem, 6vw, 5rem); scroll-margin-top: 6rem; }
+.hh-walkthrough h2 { font-size: clamp(1.9rem, 4vw, 3rem); margin-top: .55rem; }
+.hh-section-desc { color: var(--soft); margin: .8rem 0 1.5rem; }
+.hh-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 3vw, 1.8rem); }
+.hh-figure { min-width: 0; border: 1px solid var(--line); border-radius: var(--radius); background: var(--ink-2); overflow: hidden; }
+.hh-figure.wide { grid-column: 1 / -1; }
+.hh-image { display: block; background: var(--accent-deep); padding: clamp(.8rem, 2vw, 1.4rem); }
+.hh-image img { display: block; width: 100%; height: auto; margin: 0 auto; border-radius: .7rem; }
+.hh-figure.phone .hh-image img { max-width: 310px; }
+.hh-figure figcaption { padding: 1.2rem; }
+.hh-figure figcaption h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); margin-top: .45rem; }
+.hh-figure figcaption p:last-child { color: var(--soft); margin-top: .55rem; font-size: .93rem; }
+.hh-next .spread-actions { margin-top: 1.3rem; }
+#hostelhub-project { scroll-margin-top: 6rem; }
+@media (max-width: 700px) {
+  .hh-facts, .hh-gallery { grid-template-columns: minmax(0, 1fr); }
+  .hh-figure.wide { grid-column: auto; }
+  .hh-intro .btn, .hh-next .btn { max-width: 100%; padding: .75rem 1rem; font-size: .88rem; }
+}

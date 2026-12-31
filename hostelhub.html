@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HostelHub | Hiten Rajguru</title>
+    <meta name="description" content="HostelHub product concept and responsive screen walkthrough by Hiten Rajguru. A fictional hospitality prototype, with UX case study and source code." />
+    <meta name="author" content="Hiten Rajguru" />
+    <meta name="theme-color" content="#0b0e0f" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="HostelHub | Hiten Rajguru" />
+    <meta property="og:description" content="HostelHub — hospitality prototype and product-design walkthrough." />
+    <meta property="og:image" content="assets/img/hostelhub/cover.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/img/favicon-512.png" />
+    <link rel="apple-touch-icon" href="assets/img/favicon-180.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="assets/hostelhub.css" />
+  </head>
+  <body class="page-hostelhub">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" data-header>
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Hiten Rajguru — home">
+          <img class="brand-mark" src="assets/img/favicon-512.png" alt="" width="512" height="512" />
+          <span class="brand-name">Hiten Rajguru</span>
+        </a>
+        <nav class="site-nav" data-nav aria-label="Primary">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="projects.html" class="nav-link">Projects</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+          <a href="assets/docs/Hiten_Rajguru_Resume.pdf" class="nav-resume" download>Resume <i class="bi bi-download" aria-hidden="true"></i></a>
+        </nav>
+        <button class="nav-toggle" data-nav-toggle aria-label="Open menu" aria-expanded="false"><i class="bi bi-list" aria-hidden="true"></i></button>
+      </div>
+    </header>
+    <main id="main" class="hostelhub-detail">
+      <section class="hh-intro">
+        <a href="projects.html#hostelhub-project" class="hh-back"><i class="bi bi-arrow-left" aria-hidden="true"></i> All projects</a>
+        <p class="eyebrow"><span class="eyebrow-index">07</span> Product design · Full-stack prototype</p>
+        <h1>HostelHub</h1>
+        <p class="hh-tagline">Arrive. Explore. Belong.</p>
+        <p class="hh-lead">A responsive hospitality companion for hostels, hotels and student residences. This independent concept brings together the first 48 hours, local discovery and practical property support for guests and staff.</p>
+        <div class="spread-actions">
+          <a class="btn btn-primary" href="assets/docs/hostelhub-ux-case-study.pdf" target="_blank" rel="noopener noreferrer"><span>View UX case study</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+          <a class="btn btn-outline" href="https://github.com/hitenrajguru13-ai/hostelhub" target="_blank" rel="noopener noreferrer"><span>Source code</span><i class="bi bi-github" aria-hidden="true"></i></a>
+          <a class="btn btn-outline" href="#walkthrough"><span>Explore screenshots</span><i class="bi bi-arrow-down" aria-hidden="true"></i></a>
+        </div>
+        <img class="hh-cover" src="assets/img/hostelhub/cover.webp" alt="HostelHub guest overview shown on desktop and mobile with fictional data" width="1600" height="1000"/>
+        <dl class="hh-facts">
+          <div><dt>Product scope</dt><dd>Guest and administrator experience</dd></div>
+          <div><dt>My role</dt><dd>Product concept, feature scope and creative direction</dd></div>
+          <div><dt>Technology</dt><dd>Figma, React, Node.js, Express and MongoDB</dd></div>
+          <div><dt>Build</dt><dd>AI-assisted prototype and documentation</dd></div>
+        </dl>
+      </section>
+      <section class="hh-notice" aria-label="Prototype status">
+        <h2>Prototype, not a live service</h2>
+        <p>These are real screenshots from the local review build and browser fixtures using fictional sample data. This walkthrough is read-only: there are no account logins, live transit or weather calls, guest records or production bookings. Real-world usability and persistent database deployment still need validation.</p>
+      </section>
+      <section id="walkthrough" class="hh-walkthrough">
+        <p class="eyebrow"><span class="eyebrow-index">01</span> Visual walkthrough</p>
+        <h2>The guest journey</h2>
+        <p class="hh-section-desc">Select an image to view the original capture at full size.</p>
+        <div id="walkthrough-grid" class="hh-gallery">
+          <figure class="hh-figure wide">
+            <a class="hh-image" href="assets/img/hostelhub/guest-desktop.webp" target="_blank" rel="noopener noreferrer" aria-label="Open Guest dashboard screenshot at full size">
+              <img src="assets/img/hostelhub/guest-desktop.webp" alt="The fictional HostelHub guest dashboard on desktop" width="1440" height="1000" loading="lazy" />
+            </a>
+            <figcaption><p class="eyebrow">Screen 01</p><h3>Guest dashboard</h3><p>Welcome, stay information, arrival planner and quick links with desktop side navigation.</p></figcaption>
+          </figure>
+          <figure class="hh-figure phone">
+            <a class="hh-image" href="assets/img/hostelhub/guest-mobile.webp" target="_blank" rel="noopener noreferrer" aria-label="Open Mobile guest home screenshot at full size">
+              <img src="assets/img/hostelhub/guest-mobile.webp" alt="The responsive HostelHub guest home on a phone" width="390" height="844" loading="lazy" />
+            </a>
+            <figcaption><p class="eyebrow">Screen 02</p><h3>Mobile guest home</h3><p>The same experience on a narrower screen, with mobile navigation.</p></figcaption>
+          </figure>
+          <figure class="hh-figure phone">
+            <a class="hh-image" href="assets/img/hostelhub/arrival-mobile.webp" target="_blank" rel="noopener noreferrer" aria-label="Open First 48 hours screenshot at full size">
+              <img src="assets/img/hostelhub/arrival-mobile.webp" alt="First 48 hours checklist settings on the mobile app" width="390" height="844" loading="lazy" />
+            </a>
+            <figcaption><p class="eyebrow">Screen 03</p><h3>First 48 hours</h3><p>Personalize the arrival checklist by purpose and arrival window.</p></figcaption>
+          </figure>
+          <figure class="hh-figure phone">
+            <a class="hh-image" href="assets/img/hostelhub/planner-mobile.webp" target="_blank" rel="noopener noreferrer" aria-label="Open Day planner screenshot at full size">
+              <img src="assets/img/hostelhub/planner-mobile.webp" alt="Fictional day plan showing a weather outlook and budget plan" width="390" height="844" loading="lazy" />
+            </a>
+            <figcaption><p class="eyebrow">Screen 04</p><h3>Day planner</h3><p>A suggested day plan combines property activities, example weather and a budget target.</p></figcaption>
+          </figure>
+          <figure class="hh-figure phone">
+            <a class="hh-image" href="assets/img/hostelhub/help-mobile.webp" target="_blank" rel="noopener noreferrer" aria-label="Open Service request screenshot at full size">
+              <img src="assets/img/hostelhub/help-mobile.webp" alt="Maintenance service request form showing fictional data" width="390" height="844" loading="lazy" />
+            </a>
+            <figcaption><p class="eyebrow">Screen 05</p><h3>Service request</h3><p>Review a fictional service request before sending it to the property team.</p></figcaption>
+          </figure>
+          <figure class="hh-figure wide">
+            <a class="hh-image" href="assets/img/hostelhub/notices-desktop.webp" target="_blank" rel="noopener noreferrer" aria-label="Open Property notices screenshot at full size">
+              <img src="assets/img/hostelhub/notices-desktop.webp" alt="Property notices screen displaying an illustrative common room notice" width="1440" height="1000" loading="lazy" />
+            </a>
+            <figcaption><p class="eyebrow">Screen 06</p><h3>Property notices</h3><p>Guests can see property announcements and staff can manage the current notice list.</p></figcaption>
+          </figure>
+          <figure class="hh-figure wide">
+            <a class="hh-image" href="assets/img/hostelhub/accessibility-desktop.webp" target="_blank" rel="noopener noreferrer" aria-label="Open Accessibility guide screenshot at full size">
+              <img src="assets/img/hostelhub/accessibility-desktop.webp" alt="Accessibility guide showing examples of unconfirmed property details" width="1440" height="1000" loading="lazy" />
+            </a>
+            <figcaption><p class="eyebrow">Screen 07</p><h3>Accessibility guide</h3><p>Staff-reported accessibility details include a source, review status and an unknown state when not confirmed.</p></figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="hh-next">
+        <h2>Explore the full project</h2>
+        <p>Read the design decisions and technical limitations in the case study, or follow the README in the separate source repository to run the fictional local preview.</p>
+        <div class="spread-actions">
+          <a class="btn btn-primary" href="assets/docs/hostelhub-ux-case-study.pdf" target="_blank" rel="noopener noreferrer"><span>Read the case study</span><i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+          <a class="btn btn-outline" href="https://github.com/hitenrajguru13-ai/hostelhub" target="_blank" rel="noopener noreferrer"><span>View the repository</span><i class="bi bi-github" aria-hidden="true"></i></a>
+          <a class="btn btn-outline" href="projects.html#hostelhub-project"><span>Back to projects</span><i class="bi bi-arrow-left" aria-hidden="true"></i></a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/img/favicon-512.png" alt="" width="512" height="512"/>
+          <div><p class="footer-name">Hiten Rajguru</p><p class="footer-role">UI/UX Designer &amp; Creative Front-End Developer</p></div>
+        </div>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+        </nav>
+        <p class="footer-legal">&copy; <span data-year></span> Hiten Rajguru.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
